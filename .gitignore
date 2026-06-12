@@ -1,0 +1,65 @@
+# Dependency directories
+node_modules/
+dist/
+dist-ssr/
+build/
+*.local
+
+# Environment variables / secrets / sensitive files
+.env
+.env.*
+!.env.example
+*.env
+
+# Local Databases & JSON DB fallbacks
+backend/database.json
+database.json
+db.json
+
+# User Uploaded Files / Scans
+uploads/
+backend/uploads/
+
+# Python / Virtual Environment files
+.venv/
+venv/
+env/
+ENV/
+pyvenv.cfg
+.python-version
+pip-log.txt
+*.pyc
+__pycache__/
+backend/__pycache__/
+
+# AI / ML Large Models & Artifacts
+*.keras
+*.h5
+*.pkl
+*.pb
+*.onnx
+backend/model.keras
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Duplicate / nested project copy
+lung-disease-detection-ai/
